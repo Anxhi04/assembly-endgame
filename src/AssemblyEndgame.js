@@ -3,16 +3,16 @@ import Header from './components/Header';
 import React from 'react';
 import { languages } from './components/languages';
 import Language from './components/Language';
+import Keyboard from './components/Keyboard';
 
 function AssemblyEndgame() {
   // const [gameState, setGameState] = React.useState("playing");
   const [currentWord, setCurrentWord] = React.useState("react");
   function wordtobefound() {
     const word = [...currentWord.toUpperCase()];
-    word.map((letter)=> console.log(letter))
     return(
-       word.map((letter)=>{
-       return <span>{letter}</span>     
+       word.map((letter, index)=>{
+       return <span key={index}>{letter}</span>     
   }))
    
   }
@@ -36,6 +36,7 @@ function AssemblyEndgame() {
       <div className="word-to-be-found">
         {wordtobefound()}
       </div>
+      <Keyboard />
       
     </div>
   )

@@ -51,4 +51,45 @@ section.languages-container{
   font-size: 1.5rem;
   letter-spacing: 10px;
   color: white;
+  gap: 3px;
+}
+.word-to-be-found span{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 3px solid #7f7c7c;
+  padding:2px;
+  width: 30px;
+  background-color: #7f7c7c9f;
+}
+
+.keyboard {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: repeat(10, 40px);
+  justify-content: center;
+  align-items: center;
+  justify-items: center;
+  grid-auto-flow: row;
+  gap: 5px;
+}
+
+.keyboard button {
+  background-color: orange;
+  border: none;
+  color: rgb(9, 1, 1);
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+}
+.keyboard button:nth-child(n+21) {
+  grid-column: span 1;
+}
+
+/* Vendos rreshtin e tretë në mes */
+.keyboard button:nth-child(21) {
+  grid-column-start: 3; /* fillon nga kolona e tretë */
 }
